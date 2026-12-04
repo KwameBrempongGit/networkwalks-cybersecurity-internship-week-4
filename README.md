@@ -83,6 +83,9 @@ A comprehensive penetration testing report covering:
 3. Findings and Proof of Exploitation
 4. Risk Rating and Justification
 5. Recommendations and Remediation
+6. ### Penetration Testing Report
+
+[View the Full Penetration Testing Report (PDF)](./Week_04_Penetration_Testing_Public_Report.pdf)
 
 ## Key Learning Outcome
 
